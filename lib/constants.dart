@@ -13,5 +13,5 @@ class HuggingFaceConfig {
   /// provided to show where the token is used; in production you should load it
   /// from secure storage or an environment file that isn't checked in.
   static const String apiToken =
-      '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';
+      'YOUR_HUGGING_FACE_API_TOKEN_HERE';
 }
